@@ -1,0 +1,8 @@
+PCOS_data_without_infertility.xlsx
+PCOS_infertility.csv
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
