@@ -44,7 +44,7 @@ O relatorio tecnico completo (discussoes de EDA, estrategias de pre-processament
 - **Pre-processamento** (`03_pipeline_modelagem.ipynb`): split treino/teste estratificado (80/20) e `Pipeline` do sklearn com `StandardScaler`, garantindo que o scaler seja ajustado apenas no treino.
 - **Modelos**: Regressao Logistica e Random Forest, escolhidos por serem de natureza diferente (linear vs. baseado em arvores), o que torna a comparacao mais informativa.
 - **Resultados**: Regressao Logistica obteve recall de 0.98 na classe maligna (1 falso negativo em 42 casos), superando a Random Forest (recall 0.93, 3 falsos negativos).
-- **Explicabilidade**: `feature_importances_`, coeficientes da Regressao Logistica e SHAP (beeswarm global + waterfall de um falso negativo especifico) identificam quais features mais pesam nas decisoes e onde o modelo erra.
+- **Explicabilidade**: `feature_importances_`, coeficientes da Regressao Logistica e SHAP (beeswarm global da Random Forest + waterfall do falso negativo de cada um dos dois modelos, via `TreeExplainer` e `LinearExplainer`) identificam quais features mais pesam nas decisoes e onde cada modelo erra. O unico falso negativo da Regressao Logistica esta contido no conjunto de falsos negativos da Random Forest, mas o SHAP aponta um mecanismo parcialmente diferente para o mesmo paciente (tamanho do tumor na RF, textura na Regressao Logistica).
 - **Discussao critica**: cobre a comparacao entre modelos, a limitacao de um unico split de teste, o efeito da multicolinearidade na interpretabilidade e o risco clinico de depender de features de tamanho em casos de deteccao precoce. O modelo e proposto como ferramenta de apoio a decisao, nunca como substituto do diagnostico medico.
 
 ## Video de demonstracao
