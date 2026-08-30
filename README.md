@@ -1,7 +1,6 @@
-============== LINK YOUTUBE =============
-https://www.youtube.com/watch?v=RFkFZDHcRmA
-=========================================
+## Video de demonstracao
 
+https://www.youtube.com/watch?v=RFkFZDHcRmA
 
 # Tech Challenge - Fase 1 (Pós IA para Devs)
 
@@ -52,6 +51,3 @@ O relatorio tecnico completo (discussoes de EDA, estrategias de pre-processament
 - **Explicabilidade**: `feature_importances_`, coeficientes da Regressao Logistica e SHAP (beeswarm global da Random Forest + waterfall do falso negativo de cada um dos dois modelos, via `TreeExplainer` e `LinearExplainer`) identificam quais features mais pesam nas decisoes e onde cada modelo erra. O unico falso negativo da Regressao Logistica esta contido no conjunto de falsos negativos da Random Forest, mas o SHAP aponta um mecanismo parcialmente diferente para o mesmo paciente (tamanho do tumor na RF, textura na Regressao Logistica).
 - **Discussao critica**: cobre a comparacao entre modelos, a limitacao de um unico split de teste, o efeito da multicolinearidade na interpretabilidade e o risco clinico de depender de features de tamanho em casos de deteccao precoce. O modelo e proposto como ferramenta de apoio a decisao, nunca como substituto do diagnostico medico.
 
-## Video de demonstracao
-
-[link a adicionar apos gravacao]
