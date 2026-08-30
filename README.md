@@ -1,3 +1,8 @@
+============== LINK YOUTUBE =============
+https://www.youtube.com/watch?v=RFkFZDHcRmA
+=========================================
+
+
 # Tech Challenge - Fase 1 (Pós IA para Devs)
 
 Sistema de apoio ao diagnostico de cancer de mama usando Machine Learning, desenvolvido para o desafio da rede de hospitais focada em seguranca e saude da mulher.
